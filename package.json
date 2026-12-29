@@ -1,13 +1,13 @@
 {
-  "name": "delete-dsh-session",
-  "version": "1.0.0",
+  "name": "dsh-session-wipe",
+  "version": "1.0.1",
   "description": "Permanently delete sessions from the session menu in the DSH sidebar.",
   "license": "MIT",
   "author": "Xiaobukko",
-  "homepage": "https://github.com/Xiaobukko/Delete-DSH-session#readme",
+  "homepage": "https://github.com/Xiaobukko/dsh-session-wipe#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Xiaobukko/Delete-DSH-session.git"
+    "url": "git+https://github.com/Xiaobukko/dsh-session-wipe.git"
   },
   "type": "module",
   "engines": {

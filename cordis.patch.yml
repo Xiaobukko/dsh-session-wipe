@@ -1,3 +1,3 @@
 - insert:
-    - id: delete-dsh-session
-      name: 'delete-dsh-session'
+    - id: dsh-session-wipe
+      name: 'dsh-session-wipe'

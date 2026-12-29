@@ -2,7 +2,7 @@
  * Browser half: a "Delete session" item in the session menu, its confirmation dialog, and the call to the Host.
  */
 window.__ModuleLoader__.load({
-  id: 'delete-dsh-session',
+  id: 'dsh-session-wipe',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -54,9 +54,9 @@ window.__ModuleLoader__.load({
     /** The Host validates the argument; the browser half of a Remote call only names the types. */
     const codec = typeSymbol => ({ mode: 'strict', typeSymbol, create: () => ({ parse: value => value }) })
     const REMOTE = {
-      package: 'delete-dsh-session',
+      package: 'dsh-session-wipe',
       descriptors: [{
-        id: `delete-dsh-session#${ENDPOINT}`,
+        id: `dsh-session-wipe#${ENDPOINT}`,
         service: 'sessionDeletion',
         namespace: 'sessionDeletion',
         method: 'delete',
@@ -65,7 +65,7 @@ window.__ModuleLoader__.load({
           name: 'sessionId', wire: 'sessionId', source: 'json',
           codec: codec('@deepseek-ai/dsh-session/types#SessionId'),
         }],
-        result: codec('delete-dsh-session#DeletedSessions'),
+        result: codec('dsh-session-wipe#DeletedSessions'),
       }],
     }
 
