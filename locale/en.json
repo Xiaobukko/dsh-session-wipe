@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete sessions",
+    "description": "Adds “Delete session” to the menu of every session in the sidebar (right-click the session, or open its “…” menu). After you confirm, the session's history and its subagent sessions are permanently deleted, and work still in progress is stopped first. Deleted sessions cannot be restored. Files in the workspace are not affected, and uploaded images and attachments stay in the DSH data directory. Turning the plugin off only removes the menu item."
+  }
+}

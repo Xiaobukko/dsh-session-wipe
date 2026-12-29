@@ -1,0 +1,46 @@
+{
+  "name": "delete-dsh-session",
+  "version": "1.0.0",
+  "description": "Permanently delete sessions from the session menu in the DSH sidebar.",
+  "license": "MIT",
+  "author": "Xiaobukko",
+  "homepage": "https://github.com/Xiaobukko/Delete-DSH-session#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xiaobukko/Delete-DSH-session.git"
+  },
+  "type": "module",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.3.0",
+    "@deepseek-ai/dsh-typert-protocol": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}
